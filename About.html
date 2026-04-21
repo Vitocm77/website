@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+    <title>Html</title>
+    <link rel="stylesheet" href="/css/master.css">
+    <style>
+    html{
+     background-image: url("./img/grad.jpg");
+     background-position: center;
+     background-size: cover;
+     animation: change 4s infinite ease-in-out;}
+
+    @keyframes change {
+      20%
+      {
+        background-image: url("./img/grad1.jpg");
+      }
+      }
+
+
+
+    h1{ width: 100%;
+        height: 50px;
+        background-color: black;
+        color: white;
+        padding-top: 7px;
+        padding-left: 3px;
+        font-family: cursive;}
+
+    ul, li, a{ list-style: none;
+               text-decoration: none;
+               float: right;
+               color: white;
+               padding-left: 40px;
+               padding-right: 40px;}
+
+    ul{margin top: 5px;}
+
+    li{ box-shadow: 0px 0px 10px #00ffff, 0px 0px 10px #00ffff, 0px 0px 10px #00ffff;}
+
+    a{ border-radius: 5px;
+       height: 20px;
+       animation: glow 1s infinite alternate;
+       color: #ccc900;}
+
+    a:hover{transition: 0.8s;
+           background-color: #82801d;}
+
+    #navigacija{ height: 50px;}
+
+    @keyframes glow {
+    from  {
+      text-shadow: 0px 0px 15px #ccc900, 0px 0px 20px #ccc900, 0px 0px 25px #ccc900
+      }
+      to{
+      text-shadow: 0px 0px 20px #ccc900, 0px 0px 25px #ccc900, 0px 0px 30px #ccc900
+      }
+    }
+
+
+
+     .box p{ z-index: 1;
+             color: white;
+             font-size: 150%;
+             font-family: cursive;
+
+     }
+
+    .box{ height: 500px;
+          width: 100%;
+          justify-content: center;
+          align-items: center;
+          display: flex;
+          margin-top: 30px;
+          position: relative;
+          overflow: hidden;
+          border-radius: 30px;
+
+        }
+
+     .box::before{ content: '';
+                   position: absolute;
+                   width: 180px;
+                   height: 3000px;
+                   box-shadow: 0px 0px 30px;
+                   background: linear-gradient(to right, #f70094, #0800f7);
+                   animation: animate 7s linear infinite;
+                 }
+
+     .box::after{ content: '';
+                   position: absolute;
+                   inset: 4px;
+                   border-radius: 16px;
+                   background-color: black;
+                 } 
+
+     @keyframes animate {
+       0%{
+         transform: rotate(0deg);
+       }
+       100%{
+         transform: rotate(360deg);
+       }
+     }
+
+
+    </style>
+  </head>
+  <body>
+
+    <nav>
+      <div id="navigacija">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+            <li><a href="About.html">About</a></li>
+      </ul>
+      <h1>About</h1>
+      </div>
+    </nav>
+
+   <div class="box">
+<p>Ovo je stranica za prodavanje brenda koji se zove District 91</p>
+   </div>
+
+
+
+ </body>
+
+</html>
